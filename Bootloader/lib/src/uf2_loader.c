@@ -1,8 +1,8 @@
 /*------------------------------------------------------------------------------
- * uf2_loader.c: ядро загрузчика UF2 для STM32F401xC.
- * Не зависит от USB: получает по одному 512-байтному блоку.
- * Прыжок в приложение здесь НЕ реализован: наружу даны только
- * uf2_is_complete() и uf2_app_vectors_ok().
+ * uf2_loader.c: UF2 bootloader core for STM32F401xC. 
+* USB-agnostic: processes data in 512-byte blocks. 
+* Jumping to the application is NOT implemented here; only
+* `uf2_is_complete()` and `uf2_app_vectors_ok()` are exposed.
  *----------------------------------------------------------------------------*/
 #include <string.h>
 #include "uf2_loader.h"

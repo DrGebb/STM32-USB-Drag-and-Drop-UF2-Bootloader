@@ -34,7 +34,7 @@ solution:
             clock: 10000000
             protocol: swd
           images:
-            - project-context: App.Debug
+            - project-context: Bootloader.Debug
 
         - set: Flash #
           debugger:
