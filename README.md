@@ -505,3 +505,25 @@ same value.
 8. Run the test files (`--size 1024`, `--size 196608` or the maximum for the new
    area, `--shuffle`) and make sure the digest matches, `flash==bin` holds and
    `pat_err = 0`. Only then try a real application.
+
+## License
+
+Copyright (c) 2026 DrGebb
+
+My original code and documentation in this repository (the UF2 loader, flash driver, boot control, virtual disk logic and helper scripts) are released under the **MIT License**, see [LICENSE](LICENSE).
+
+### Third-party files
+
+These files are not relicensed under MIT:
+
+- `App/uf2conv.py`, `uf2conv.c`, `uf2families.json`, `uf2conv.md`: from [microsoft/uf2](https://github.com/microsoft/uf2) (MIT).
+- `USBD_User_MSC_0.c` contains parts of the Arm MDK-Middleware MSC template (Arm).
+- `STM32CubeMX/`, `Bootloader/CUBEMX/` and `RTE/`: see file headers and `LICENSE.txt` files.
+
+MDK-Middleware, CMSIS-Driver_STM32 and other CMSIS Packs are not included and are downloaded at build time under their own licenses.
+
+### Toolchain notice
+
+Built with Keil MDK v6 (Arm Compiler 6.24) and MDK-Middleware under the MDK-Community (non-commercial) license. Commercial use requires a paid Arm license (MDK Essential / Professional), see [Keil MDK](https://www.keil.arm.com/keil-mdk).
+
+No prebuilt firmware is distributed.
